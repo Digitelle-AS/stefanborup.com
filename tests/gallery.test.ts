@@ -62,10 +62,13 @@ const jsonGallery = (slug: string, name: string, order: number): Gallery => ({
 const JSON_GALLERIES = [jsonGallery('portretter', 'Portretter og Miljøbilder', 0), jsonGallery('produktbilder', 'Produktbilder', 1), jsonGallery('arkitektur', 'Arkitektur', 2)];
 const img = (key: string) => ({ key, src: `/images/dropbox/${key}-2560.webp`, thumb: `/images/dropbox/${key}-900.webp`, alt: '' });
 
-test('merge: without Dropbox data the JSON galleries are used unchanged', () => {
+test('merge: without synced data the JSON galleries are used unchanged', () => {
   assert.deepEqual(mergeGalleries(JSON_GALLERIES, null).map((g) => g.slug), ['portretter', 'produktbilder', 'arkitektur']);
   const empty: SyncedData = { syncedAt: '', galleries: [{ slug: 'portretter', name: 'Portretter', order: 1, cover: null, images: [] }] };
-  assert.equal(mergeGalleries(JSON_GALLERIES, empty)[0].images[0].key, 'old');
+  // With synced data, an emptied service shows no images (not the old JSON ones) but keeps its cover.
+  const out = mergeGalleries(JSON_GALLERIES, empty);
+  assert.deepEqual(out.map((g) => g.images.length), [0, 0, 0]);
+  assert.equal(out[0].cover.src, '/portretter.webp');
 });
 
 test('merge: each service takes its own folder; JSON keeps the texts; new folders become categories', () => {
@@ -76,9 +79,9 @@ test('merge: each service takes its own folder; JSON keeps the texts; new folder
     { slug: 'tom', name: 'Tom', order: 4, cover: null, images: [] },
   ] };
   const out = mergeGalleries(JSON_GALLERIES, synced);
-  // Services keep their order; produktbilder has no folder and keeps its JSON images; tom is empty.
+  // Services keep their order; produktbilder has no folder and so no images; tom is empty.
   assert.deepEqual(out.map((g) => g.slug), ['portretter', 'produktbilder', 'arkitektur', 'bryllup']);
-  assert.equal(out[1].images[0].key, 'old');
+  assert.deepEqual(out[1].images, []);
   assert.equal(out[2].cover.src, '/images/dropbox/c1-2560.webp');
   assert.equal(out[3].order, 3);
   assert.equal(out[0].name, 'Portretter og Miljøbilder');

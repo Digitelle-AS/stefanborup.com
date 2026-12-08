@@ -5,7 +5,9 @@
 // - Every service in src/content/galleries/*.json (portretter, produktbilder, arkitektur) always
 //   exists and keeps its texts (intro, CTA, SEO, layout, display name). It takes its images (and
 //   cover image, if any) from the category folder with the same slug or name ("01 Portretter").
-//   Without such a folder, or while that folder is empty, it keeps the images in its JSON file.
+//   Without such a folder (for example after Stefan deleted all its images in /admin) it has no
+//   images; only its JSON cover stays as the top image of the page. The images in the JSON file
+//   are used only without synced data.
 // - A folder without a JSON file becomes a new category with neutral default texts.
 // - The services keep their JSON order (same as the home page). New categories come after them,
 //   in folder order ("04 Bryllup" before "05 Konfirmasjon").
@@ -48,8 +50,9 @@ export function mergeGalleries(json: Gallery[], synced: SyncedData | null): Gall
   const matches = (j: Gallery, s: SyncedGallery) => j.slug === s.slug || slugify(j.name) === s.slug;
 
   const services = json.map((j) => {
+    if (!synced) return j;
     const s = active.find((a) => matches(j, a));
-    if (!s) return j;
+    if (!s) return { ...j, images: [] };
     return { ...j, images: s.images, cover: s.cover ?? j.cover };
   });
   const after = Math.max(-1, ...json.map((j) => j.order)) + 1;
