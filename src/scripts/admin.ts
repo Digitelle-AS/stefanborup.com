@@ -116,7 +116,7 @@ async function render() {
     const h = document.createElement('h2');
     h.textContent = cat.title;
     const info = document.createElement('small');
-    info.textContent = cat.images.length ? `${cat.images.length} ${cat.images.length === 1 ? 'bilde' : 'bilder'}` : (cat.service ? 'Ingen bilder lastet opp: siden viser de gamle bildene' : 'Ingen bilder ennå');
+    info.textContent = cat.images.length ? `${cat.images.length} ${cat.images.length === 1 ? 'bilde' : 'bilder'}` : (cat.service ? 'Ingen bilder: siden viser bare teksten' : 'Ingen bilder ennå');
     head.append(h, info);
     if (!cat.service && cat.images.length) {
       const delAll = document.createElement('button');
@@ -207,7 +207,7 @@ async function tile(cat: Category, img: Img, isStar: boolean): Promise<HTMLEleme
   const del = document.createElement('button');
   del.type = 'button';
   del.className = 'del';
-  del.textContent = '×';
+  del.textContent = 'Slett';
   del.title = 'Slett bildet';
   del.setAttribute('aria-label', `Slett ${label}`);
   del.onclick = async () => {

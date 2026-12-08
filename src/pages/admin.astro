@@ -59,10 +59,8 @@ const services = (await getCollection('galleries'))
     .tile .star svg { width: 20px; height: 20px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linejoin: round; }
     .tile .star[aria-pressed="true"] svg { fill: #f5b301; stroke: #f5b301; }
     .tile .star:hover svg { stroke: #f5b301; }
-    .tile .del { left: 6px; font-size: 22px; line-height: 1; opacity: 0; transition: opacity .15s; }
-    .tile:hover .del, .tile .del:focus-visible { opacity: 1; }
-    .tile .del:hover { background: var(--danger); }
-    @media (hover: none) { .tile .del { opacity: 1; } }
+    .tile .del { top: auto; bottom: 6px; left: 6px; width: auto; height: 30px; padding: 0 .75rem; border-radius: 999px; font-size: .85rem; font-weight: 600; background: rgba(0,0,0,.6); }
+    .tile .del:hover, .tile .del:focus-visible { background: var(--danger); }
     .empty { color: var(--muted); font-style: italic; grid-column: 1 / -1; margin: 0; }
     .new-cat button { white-space: nowrap; }
     .new-cat { display: flex; gap: 8px; max-width: 520px; }
@@ -87,6 +85,7 @@ const services = (await getCollection('galleries'))
       Nettsiden oppdateres av seg selv etter hver endring, og endringen er synlig etter et par minutter.
       Dra bildene for å endre rekkefølgen (på mobil: hold fingeren på bildet litt før du drar).
       Trykk på stjernen for å fremheve bildet som vises stort øverst på siden.
+      Trykk «Slett» på et bilde for å fjerne det fra nettsiden.
     </p>
     <div class="status" id="status" hidden></div>
     <div id="cats"></div>
