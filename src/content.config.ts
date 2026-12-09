@@ -39,7 +39,7 @@ const site = defineCollection({
     hero: z.object({
       slides: z.array(z.object({ key: z.string(), image, title: z.string().default(''), subtitle: z.string().default(''), buttonLink: z.string().default(''), buttonLabel: z.string().default('') })),
     }),
-    intro: z.object({ title: z.string(), text: z.string() }),
+    intro: z.object({ heading: z.string().default(''), title: z.string(), text: z.string() }),
     about: z.object({
       title: z.string(), text: z.string(), image, quote: z.string(), story: z.string(),
       pageLead: z.string(), storyHeading: z.string(), ctaHeading: z.string(), ctaText: z.string(),
