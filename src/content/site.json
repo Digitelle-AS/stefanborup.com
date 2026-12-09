@@ -56,6 +56,7 @@
       "storyHeading": "Min historie"
     },
     "intro": {
+      "heading": "Fotograf i Lillestrøm",
       "text": "I en verden der oppmerksomhet er valuta, er visuell kvalitet ikke et valg – det er en nødvendighet. Stefan hjelper ambisiøse bedrifter med å skape bilder og video som fanger, formidler og får folk til å handle.",
       "title": "Hvis bildene dine ikke selger for deg – hvem gjør det da?"
     },
@@ -251,7 +252,7 @@
     },
     "contact": {
       "text": "Book en konsultasjon nedenfor, så tar vi kontakt!",
-      "title": "Kontakt mig i dag, og lad os tale om dine idéer, ønsker og muligheder."
+      "title": "Kontakt meg i dag, så snakker vi om dine idéer, ønsker og muligheter."
     },
     "services": [
       {
@@ -298,7 +299,7 @@
       },
       {
         "key": "s4",
-        "body": "Med fokus på detaljer leveres der vakre bilder til veggen din. Høy kvalitets bilder som gjør at du kan få det i akkurat den størrelse du ønsker.",
+        "body": "Med fokus på detaljer leveres det vakre bilder til veggen din. Alle bilder er i høy kvalitet, så du kan få dem i akkurat den størrelsen du ønsker.",
         "lead": "",
         "link": "/arkitektur",
         "image": {
