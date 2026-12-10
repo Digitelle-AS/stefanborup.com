@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import { mobileHero, mobileHeroMedia } from '../lib/mobile-hero';
 interface Props { slides: { key: string; image: { src: string; alt: string } }[] }
 const slides = Astro.props.slides.filter((s) => s.image?.src);
 const SLIDE = 'absolute inset-0 transition-opacity duration-1000 ease-in-out';
@@ -10,7 +11,10 @@ const DOT_OFF = 'h-2 rounded-full transition-all duration-300 w-2 bg-foreground/
 <section class="relative h-screen w-full overflow-hidden" aria-roledescription="karusell" data-hero data-slide-class={SLIDE} data-dot-on={DOT_ON} data-dot-off={DOT_OFF}>
   {slides.map((s, i) => (
     <div class={`${SLIDE} ${i === 0 ? 'opacity-100 z-10' : 'opacity-0 z-0'}`} aria-hidden={i === 0 ? 'false' : 'true'} data-slide>
-      <img src={s.image.src} alt={s.image.alt} decoding="async" loading={i === 0 ? 'eager' : 'lazy'} class="w-full h-full object-cover" />
+      <picture style="display:contents">
+        {mobileHero(s.image.src) && <source media={mobileHeroMedia(100)} srcset={mobileHero(s.image.src)} />}
+        <img src={s.image.src} alt={s.image.alt} decoding="async" loading={i === 0 ? 'eager' : 'lazy'} class="w-full h-full object-cover" />
+      </picture>
     </div>
   ))}
   <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent z-20"></div>

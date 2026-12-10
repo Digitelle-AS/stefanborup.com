@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import GalleryGrid from './GalleryGrid.astro';
+import { mobileHero, mobileHeroMedia } from '../lib/mobile-hero';
 import { paragraphs, galleryItems } from '../lib/content';
 import type { CollectionEntry } from 'astro:content';
 interface Props { gallery: CollectionEntry<'galleries'>['data'] }
@@ -12,7 +13,10 @@ const description = g.seoDescription || g.heroSubtitle || g.intro.slice(0, 155);
   <main>
     <section class="relative h-[75vh] min-h-[460px] flex items-end overflow-hidden">
       <div class="absolute inset-0">
-        <img src={g.cover.src} alt={g.cover.alt || g.name} decoding="async" loading="eager" class="w-full h-full object-cover" />
+        <picture style="display:contents">
+          {mobileHero(g.cover.src) && <source media={mobileHeroMedia(75)} srcset={mobileHero(g.cover.src)} />}
+          <img src={g.cover.src} alt={g.cover.alt || g.name} decoding="async" loading="eager" class="w-full h-full object-cover" />
+        </picture>
         <div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-background/10"></div>
       </div>
       <div class="relative z-10 container-custom pb-16 md:pb-24">
@@ -33,7 +37,7 @@ const description = g.seoDescription || g.heroSubtitle || g.intro.slice(0, 155);
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-10">
         {g.images.length === 0
           ? <p class="text-center text-muted-foreground py-20">Nye bilder kommer snart.</p>
-          : <GalleryGrid items={galleryItems(g)} aspect={g.layout === 'portrait' ? 'aspect-[3/4]' : undefined} />}
+          : <GalleryGrid items={galleryItems(g, true)} aspect={g.layout === 'portrait' ? 'aspect-[3/4]' : undefined} />}
       </div>
     </section>
     {(g.ctaHeading || g.ctaText) && (

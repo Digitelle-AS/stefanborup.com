@@ -30,7 +30,8 @@ const year = new Date().getFullYear();
         <nav class="flex flex-col gap-2">
           {footer.email && <a class={`${link} inline-flex items-center gap-2`} href={`mailto:${footer.email}`}><Icon name="mail" size={14} />{' '}{footer.email}</a>}
           {footer.phone && <a class={`${link} inline-flex items-center gap-2`} href={`tel:${footer.phone.replace(/\s/g, '')}`}><Icon name="phone" size={14} />{' '}{footer.phone}</a>}
-          <a class={link} href="/bestilling">Book en session</a>
+          {footer.address && <span class="text-sm text-muted-foreground inline-flex items-center gap-2"><Icon name="map-pin" size={14} />{' '}{footer.address}</span>}
+          <a class={`${link} mt-3`} href="/bestilling">Book en session</a>
           <a class={link} href="/om-stefan">Om Stefan</a>
         </nav>
       </div>
