@@ -56,7 +56,7 @@ const site = defineCollection({
     latestShoot: z.object({ title: z.string(), text: z.string(), link: z.string(), buttonLabel: z.string(), image }),
     contact: z.object({ title: z.string(), text: z.string() }),
     footer: z.object({
-      description: z.string(), email: z.string().default(''), phone: z.string().default(''),
+      description: z.string(), email: z.string().default(''), phone: z.string().default(''), address: z.string().default(''),
       facebook: z.string().default(''), instagram: z.string().default(''), linkedin: z.string().default(''),
     }),
   }),
