@@ -5,7 +5,7 @@ import Icon from './Icon.astro';
 import type { GalleryItem } from '../lib/content';
 interface Props { items: GalleryItem[]; aspect?: string; hidden?: boolean; tab?: string }
 const { items, aspect, hidden = false, tab } = Astro.props;
-const lightboxData = JSON.stringify(items.map((i) => ({ src: i.full, title: i.title, description: i.description })));
+const lightboxData = JSON.stringify(items.map((i) => ({ src: i.full, title: i.title, description: i.description, category: i.category })));
 ---
 <div data-gallery={lightboxData} data-tab-panel={tab} hidden={hidden}>
   {items.length === 0 ? <p class="text-center py-20 text-muted-foreground">Ingen bilder ennå.</p> : (
