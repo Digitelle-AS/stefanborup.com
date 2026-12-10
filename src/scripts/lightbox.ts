@@ -31,7 +31,7 @@ export function openLightbox(images: Img[], start: number, opener?: HTMLElement)
       + `<div class="absolute top-6 left-6 z-50 text-xs uppercase tracking-[0.2em] text-foreground/70">${index + 1} / ${images.length}</div>`
       + (many ? `<button data-prev class="${NAV.replace('absolute ', 'absolute left-2 md:left-6 ')}" aria-label="Forrige bilde">${iconSvg('chevron-left', { size: 44, strokeWidth: 1 })}</button>` : '')
       + `<div class="flex flex-col items-center justify-center w-full h-full px-4 md:px-20 py-16"><img src="${esc(img.src)}" alt="${esc(img.title)}" class="max-w-full max-h-[85vh] w-auto h-auto object-contain animate-fade-in select-none" draggable="false">`
-      + ((img.title || img.description) ? `<div class="mt-6 text-center max-w-2xl px-4"><h3 class="text-foreground text-lg md:text-xl font-medium">${esc(img.title)}</h3>${img.description ? `<p class="text-muted-foreground text-sm mt-1">${esc(img.description)}</p>` : ''}</div>` : '')
+      + (img.description ? `<div class="mt-6 text-center max-w-2xl px-4"><p class="text-muted-foreground text-sm">${esc(img.description)}</p></div>` : '')
       + `</div>`
       + (many ? `<button data-next class="${NAV.replace('absolute ', 'absolute right-2 md:right-6 ')}" aria-label="Neste bilde">${iconSvg('chevron-right', { size: 44, strokeWidth: 1 })}</button>` : '');
     // Preload neighbours, like the original.

@@ -26,6 +26,12 @@ test('alt text from file names, but not camera names', () => {
   assert.equal(altFromFileName('DSC01234.jpg'), '');
   assert.equal(altFromFileName('_MG_5555.jpg'), '');
   assert.equal(altFromFileName('0042.jpg'), '');
+  assert.equal(altFromFileName('SAB7303.jpg'), '');
+  assert.equal(altFromFileName('SAB7358 1.jpg'), '');
+  assert.equal(altFromFileName('ur02158-Edit.jpg'), '');
+  assert.equal(altFromFileName('1898748953553067_3737806005010956288_n-2.jpg'), '');
+  assert.equal(altFromFileName('f1966a94-9b1a-4b53-b1f0-9bba2b329dbf.jpg'), '');
+  assert.equal(altFromFileName('Bryllup 2024.jpg'), 'Bryllup 2024');
 });
 
 test('planGalleries: categories, order, hidden folders, covers and file filtering', () => {

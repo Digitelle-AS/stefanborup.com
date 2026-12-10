@@ -5,7 +5,7 @@
         {
           "key": "h1",
           "image": {
-            "alt": "Fotografi av Stefan Borup",
+            "alt": "Sju håndverkere løper mot kamera på en gressplen",
             "src": "/images/published/seed/hero-1.webp",
             "thumb": "/images/published/seed/hero-1.webp"
           },
@@ -17,7 +17,7 @@
         {
           "key": "h2",
           "image": {
-            "alt": "Fotografi av Stefan Borup",
+            "alt": "To kokker legger opp mat på et restaurantkjøkken, i svart-hvitt",
             "src": "/images/published/seed/hero-2.webp",
             "thumb": "/images/published/seed/hero-2.webp"
           },
@@ -29,7 +29,7 @@
         {
           "key": "h3",
           "image": {
-            "alt": "Portrett av Stefan Borup",
+            "alt": "Studioportrett av mann med rødt hår og skjegg i mørkeblå blazer",
             "src": "/images/published/seed/hero-3.webp",
             "thumb": "/images/published/seed/hero-3.webp"
           },
@@ -43,7 +43,7 @@
     "about": {
       "text": "Stefan Borup er en erfaren fotograf med base i Lillestrøm. Opprinnelig fra Danmark, har han utviklet en stil som kombinerer det beste fra både dansk og norsk estetikk. Hans arbeid kjennetegnes av en klassisk og tidløs tilnærming, enten det gjelder portretter, produktbilder.",
       "image": {
-        "alt": "Stefan Borup - Fotograf",
+        "alt": "Fotograf Stefan Borup",
         "src": "/images/published/seed/om-stefan.webp",
         "thumb": "/images/published/seed/om-stefan.webp"
       },
@@ -262,7 +262,7 @@
         "lead": "Før du får sagt ett ord – har bildet ditt allerede talt.",
         "link": "/portretter",
         "image": {
-          "alt": "Portrett fotografi",
+          "alt": "Studioportrett av mann med rødt hår og skjegg i mørkeblå blazer",
           "src": "/images/published/seed/hero-3.webp",
           "thumb": "/images/published/seed/hero-3.webp"
         },
@@ -276,7 +276,7 @@
         "lead": "",
         "link": "/produktbilder",
         "image": {
-          "alt": "Produktfotografi",
+          "alt": "Dessert på keramikkfat",
           "src": "/images/published/seed/produktbilder.webp",
           "thumb": "/images/published/seed/produktbilder.webp"
         },
@@ -290,7 +290,7 @@
         "lead": "",
         "link": "/produktbilder",
         "image": {
-          "alt": "Klokke produktfoto",
+          "alt": "Armbåndsur med blå urskive og brun lærreim",
           "src": "/images/published/seed/klokke.jpg",
           "thumb": "/images/published/seed/klokke.jpg"
         },
@@ -304,7 +304,7 @@
         "lead": "",
         "link": "/arkitektur",
         "image": {
-          "alt": "Arkitektur fotografi",
+          "alt": "Hvelvet tak i en katedral, sett rett nedenfra",
           "src": "/images/published/seed/arkitektur.webp",
           "thumb": "/images/published/seed/arkitektur.webp"
         },
@@ -317,7 +317,7 @@
       "link": "/portefolje",
       "text": "Vil du se hva Stefan kan gjøre for deg? Ta en titt bak kulissene og se et utvalg av bilder fra vår siste fotoshoot.",
       "image": {
-        "alt": "Bak kulissene",
+        "alt": "Syklist med sekk i fart langs vannet",
         "src": "/images/published/seed/latest-session.webp",
         "thumb": "/images/published/seed/latest-session.webp"
       },

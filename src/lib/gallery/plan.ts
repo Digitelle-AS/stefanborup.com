@@ -11,7 +11,8 @@
 //   <category>/cover.jpg   -> (or forside.jpg) the category's hero image, not in the grid
 // In /admin, the order (drag and drop) and the starred hero image are saved in SETTINGS_PATH.
 // Images are sorted by the saved order, then by file name ("01 ...", "02 ..." or camera numbers both work).
-// The file name becomes the alt text, unless it looks like a camera name (IMG_1234).
+// The file name becomes the alt text, unless it looks like a camera name (IMG_1234, SAB7303).
+// A description in src/data/image-descriptions.json (by image key) wins over the file name.
 // Files directly in the root and files in subfolders starting with "_" are ignored.
 // Deeper subfolders inside a category are included in that category.
 
@@ -72,6 +73,9 @@ export function altFromFileName(name: string): string {
   const base = baseName(name).replace(/^\d+[\s._-]+/, '').replace(/[_-]+/g, ' ').replace(/\s+/g, ' ').trim();
   if (!base || /^\d+$/.test(base)) return '';
   if (/^(img|dsc|dscf|dscn|dji|mg|_mg|pxl|p|mvi|photo|image|bilde|foto|screenshot)\s?\d/i.test(base)) return '';
+  // Camera and export names: "SAB7303", "ur02158 Edit", long ids. A plain year ("Bryllup 2024") is fine.
+  if (base.split(' ').some((w) => /\d{4,}/.test(w) && !/^(19|20)\d\d$/.test(w))) return '';
+  if (/^[a-z]{1,5}\d{3,}\b/i.test(base)) return '';
   return base;
 }
 

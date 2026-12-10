@@ -17,8 +17,7 @@ const lightboxData = JSON.stringify(items.map((i) => ({ src: i.full, title: i.ti
             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
               <div class="absolute top-3 right-3 p-2 rounded-full bg-background/30 backdrop-blur-sm text-foreground"><Icon name="expand" size={16} strokeWidth={1.5} /></div>
               <div class="absolute bottom-0 left-0 right-0 p-5">
-                <h3 class="text-white font-medium text-base md:text-lg leading-tight">{item.title}</h3>
-                {item.category && <span class="text-white/70 text-xs uppercase tracking-[0.2em] mt-1 block">{item.category}</span>}
+                {item.category && <span class="text-white/70 text-xs uppercase tracking-[0.2em] block">{item.category}</span>}
                 {item.description && <p class="text-white/80 text-sm mt-2 line-clamp-2 font-light">{item.description}</p>}
               </div>
             </div>
