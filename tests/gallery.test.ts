@@ -252,3 +252,11 @@ test('admin: wrong method, unknown action and missing config', async () => {
   assert.equal((await handleAdmin(req('nope'), deps(blob))).status, 404);
   assert.equal((await handleAdmin(post('login', { password: PASSWORD }), deps(blob, { env: {} }))).status, 500);
 });
+
+test('richText: escapes text and turns [text](/path) into links', async () => {
+  const { richText, plainText } = await import('../src/lib/rich.ts');
+  assert.equal(richText('Fyll ut [skjemaet](/bestilling) nå'), 'Fyll ut <a href="/bestilling" class="text-gold underline underline-offset-4">skjemaet</a> nå');
+  assert.equal(richText('<b>«Andre» & mer</b>'), '&lt;b&gt;«Andre» &amp; mer&lt;/b&gt;');
+  assert.equal(richText('[x](javascript:alert(1))'), '[x](javascript:alert(1))');
+  assert.equal(plainText('Se [produktbilder](/produktbilder).'), 'Se produktbilder.');
+});

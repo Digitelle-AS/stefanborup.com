@@ -7,7 +7,7 @@
     "src": "/images/published/seed/hero-3.webp",
     "thumb": "/images/published/seed/hero-3.webp"
   },
-  "intro": "Et profesjonelt headshot er ikke bare et bilde – det er ditt førsteinntrykk. På LinkedIn, på nettsiden, i presentasjoner eller i søknadsbunken. Vil du bli valgt bort – eller valgt inn?\n\nSe ut som den du faktisk er – kompetent, trygg og til å stole på.\n\nStefan guider deg gjennom hele prosessen for å få frem et uttrykk som skaper tillit og nysgjerrighet. Bildet ditt skal ikke bare vise hvem du er – det skal jobbe for deg.",
+  "intro": "Et profesjonelt headshot er ikke bare et bilde – det er ditt førsteinntrykk. På LinkedIn, på nettsiden, i presentasjoner eller i søknadsbunken. Vil du bli valgt bort – eller valgt inn?\n\nSe ut som den du faktisk er – kompetent, trygg og til å stole på.\n\nJeg guider deg gjennom hele prosessen for å få frem et uttrykk som skaper tillit og nysgjerrighet. Bildet ditt skal ikke bare vise hvem du er – det skal jobbe for deg.",
   "images": [
     {
       "alt": "Janick Loewe i mørkeblå dress foran en glassfasade",
@@ -41,13 +41,53 @@
     }
   ],
   "layout": "portrait",
-  "ctaText": "Sørg for at du gjør inntrykk før du engang har sagt hei. Ta kontakt for å booke en portrett-session.",
+  "ctaText": "Sørg for at du gjør inntrykk før du engang har sagt hei. Ta kontakt for å bestille en portrett-session.",
   "visible": true,
-  "ctaLabel": "Book nå",
-  "seoTitle": "Portrett og Miljøbilder | Stefan Borup Foto",
-  "ctaHeading": "Book din session i dag",
+  "ctaLabel": "Bestill nå",
+  "seoTitle": "Portrettfotograf i Lillestrøm | Stefan Borup Foto",
+  "ctaHeading": "Bestill portrettfotografering",
   "heroSubtitle": "Før du får sagt ett ord – har bildet ditt allerede talt.",
   "introHeading": "Ditt førsteinntrykk",
-  "seoDescription": "Profesjonelle portretter og headshots som gjør inntrykk. Se ut som den du faktisk er – kompetent, trygg og til å stole på.",
-  "order": 0
+  "seoDescription": "Headshots, miljøbilder og ansattbilder til LinkedIn, nettsiden og søknader. Jeg guider deg gjennom fotograferingen, også om du er uvant foran kameraet.",
+  "order": 0,
+  "h1": "Portrettfotograf i Lillestrøm",
+  "steps": {
+    "heading": "Slik foregår en portrettfotografering",
+    "items": [
+      "Du fyller ut [bestillingsskjemaet](/bestilling) og velger ønsket dato.",
+      "Jeg tar kontakt. Vi snakker om hva du ønsker, og avtaler tid og sted.",
+      "Jeg fotograferer deg.",
+      "Du får de ferdige bildene."
+    ]
+  },
+  "local": {
+    "heading": "Portrettfoto i Lillestrøm og omegn",
+    "text": "Jeg har base i Lillestrøm og har over 15 års erfaring som fotograf. Trenger du en portrettfotograf i Lillestrøm og resten av Romerike, til deg selv eller til ansattbilder i bedriften, tar jeg gjerne oppdraget.\n\nTrenger bedriften også produktbilder? Se [produktbilder](/produktbilder)."
+  },
+  "quote": {
+    "quote": "Vi er meget fornøyd med tjenesten vi fikk levert av Fotograf Stefan Borup. Ikke bare er han en utrolig dyktig fotograf, men han skaper glede og får omgivelsene til og le og slappe av.",
+    "author": "Benjamin Eriksen",
+    "role": "Daglig Leder - Framdrift"
+  },
+  "faq": {
+    "heading": "Vanlige spørsmål om portretter",
+    "items": [
+      {
+        "q": "Hvor mye koster det å ta bilder hos en fotograf?",
+        "a": "Det avhenger av hvor mange som skal fotograferes, hvor mange bilder du trenger og hvor fotograferingen skal skje. Fortell hva du trenger i [bestillingsskjemaet](/bestilling), så tar jeg kontakt og gir deg en pris."
+      },
+      {
+        "q": "Jeg er ikke vant til å bli fotografert. Går det bra?",
+        "a": "Ja. De fleste synes det er uvant å stå foran kameraet. Jeg sier fra underveis om hvordan du kan stå og hvor du skal se, så du kan slappe av."
+      },
+      {
+        "q": "Hva er forskjellen på et headshot og et miljøbilde?",
+        "a": "Et headshot er et nært portrett som passer til profilbilder, for eksempel på LinkedIn. Et miljøbilde viser deg i en sammenheng, for eksempel på arbeidsplassen, og passer godt til nettsider og artikler."
+      },
+      {
+        "q": "Hvordan bestiller jeg?",
+        "a": "Velg ønsket dato i [bestillingsskjemaet](/bestilling) og «Andre oppdrag» som fotopakke. Skriv hva bildene skal brukes til, og om det gjelder én person eller flere."
+      }
+    ]
+  }
 }

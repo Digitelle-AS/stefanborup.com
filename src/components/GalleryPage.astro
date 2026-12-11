@@ -3,6 +3,8 @@ import Layout from '../layouts/Layout.astro';
 import GalleryGrid from './GalleryGrid.astro';
 import { mobileHero, mobileHeroMedia } from '../lib/mobile-hero';
 import { paragraphs, galleryItems } from '../lib/content';
+import { richText } from '../lib/rich';
+import Icon from './Icon.astro';
 import type { CollectionEntry } from 'astro:content';
 interface Props { gallery: CollectionEntry<'galleries'>['data'] }
 const { gallery: g } = Astro.props;
@@ -21,7 +23,7 @@ const description = g.seoDescription || g.heroSubtitle || g.intro.slice(0, 155);
       </div>
       <div class="relative z-10 container-custom pb-16 md:pb-24">
         <span class="inline-block w-12 h-px bg-primary mb-6"></span>
-        <h1 class="heading-xl mb-4 max-w-3xl">{g.name}</h1>
+        <h1 class="heading-xl mb-4 max-w-3xl">{g.h1 || g.name}</h1>
         {g.heroSubtitle && <p class="body-lg text-foreground/85 max-w-2xl">{g.heroSubtitle}</p>}
       </div>
     </section>
@@ -40,6 +42,52 @@ const description = g.seoDescription || g.heroSubtitle || g.intro.slice(0, 155);
           : <GalleryGrid items={galleryItems(g, true)} aspect={g.layout === 'portrait' ? 'aspect-[3/4]' : undefined} />}
       </div>
     </section>
+    {g.steps && g.steps.items.length > 0 && (
+      <section class="py-16 md:py-24 bg-dark-surface">
+        <div class="container-custom max-w-3xl">
+          <h2 class="heading-md text-gold mb-6">{g.steps.heading}</h2>
+          <ol class="steps">
+            {g.steps.items.map((s) => <li><p class="body-md text-muted-foreground" set:html={richText(s)} /></li>)}
+          </ol>
+        </div>
+      </section>
+    )}
+    {g.local && (
+      <section class="py-16 md:py-24">
+        <div class="container-custom max-w-3xl">
+          <h2 class="heading-md text-gold mb-6">{g.local.heading}</h2>
+          <div class="space-y-4">{paragraphs(g.local.text).map((p) => <p class="body-md text-muted-foreground" set:html={richText(p)} />)}</div>
+        </div>
+      </section>
+    )}
+    {g.quote && (
+      <section class="py-16 md:py-24 bg-dark-deeper">
+        <figure class="container-custom max-w-3xl text-center">
+          <Icon name="quote" class="w-10 h-10 text-gold mx-auto mb-6 opacity-50" />
+          <blockquote class="body-lg text-foreground mb-8">«{g.quote.quote}»</blockquote>
+          <figcaption>
+            <p class="font-semibold text-foreground">{g.quote.author}</p>
+            {g.quote.role && <p class="text-sm text-muted-foreground">{g.quote.role}</p>}
+          </figcaption>
+        </figure>
+      </section>
+    )}
+    {!g.quote && g.band && (
+      <section><img src={g.band.src} alt={g.band.alt} decoding="async" loading="lazy" class="band w-full object-cover" /></section>
+    )}
+    {g.faq && g.faq.items.length > 0 && (
+      <section class="py-16 md:py-24">
+        <div class="container-custom max-w-3xl">
+          <h2 class="heading-md text-gold mb-6">{g.faq.heading}</h2>
+          {g.faq.items.map((f) => (
+            <details class="faq border-t border-border py-6">
+              <summary class="body-lg font-semibold text-foreground"><h3>{f.q}</h3><span class="faq-mark text-gold" aria-hidden="true">+</span></summary>
+              <p class="body-md text-muted-foreground" set:html={richText(f.a)} />
+            </details>
+          ))}
+        </div>
+      </section>
+    )}
     {(g.ctaHeading || g.ctaText) && (
       <section class="py-20 bg-dark-surface">
         <div class="container-custom text-center">
@@ -51,3 +99,28 @@ const description = g.seoDescription || g.heroSubtitle || g.intro.slice(0, 155);
     )}
   </main>
 </Layout>
+<style>
+  /* Steps: a thin gold line with one dot per step. */
+  .steps { list-style: none; margin: 0 0 0 5px; padding: 0; border-left: 1px solid hsl(var(--gold) / 0.45); }
+  .steps li { position: relative; padding: 0 0 1.5rem 1.75rem; }
+  .steps li:last-child { padding-bottom: 0.25rem; }
+  .steps li::before { content: ''; position: absolute; left: -5px; top: 0.45rem; width: 9px; height: 9px; border-radius: 50%; background: hsl(var(--gold)); }
+  .band { display: block; height: 60vh; min-height: 260px; max-height: 600px; }
+  /* Questions: closed until tapped on mobile, always open from tablet width (script below). */
+  .faq summary { display: flex; justify-content: space-between; gap: 1rem; cursor: pointer; list-style: none; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary h3 { font: inherit; margin: 0; }
+  .faq[open] summary { margin-bottom: 0.75rem; }
+  .faq[open] .faq-mark { transform: rotate(45deg); }
+  @media (min-width: 768px) {
+    .faq summary { cursor: default; pointer-events: none; }
+    .faq-mark { display: none; }
+  }
+</style>
+<script>
+  // From tablet width the answers stay open; on mobile they open on tap.
+  const wide = window.matchMedia('(min-width: 768px)');
+  const sync = () => { if (wide.matches) document.querySelectorAll<HTMLDetailsElement>('details.faq').forEach((d) => (d.open = true)); };
+  sync();
+  wide.addEventListener('change', sync);
+</script>
