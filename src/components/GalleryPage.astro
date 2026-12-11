@@ -39,7 +39,7 @@ const description = g.seoDescription || g.heroSubtitle || g.intro.slice(0, 155);
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-10">
         {g.images.length === 0
           ? <p class="text-center text-muted-foreground py-20">Nye bilder kommer snart.</p>
-          : <GalleryGrid items={galleryItems(g, true)} aspect={g.layout === 'portrait' ? 'aspect-[3/4]' : undefined} />}
+          : <GalleryGrid fold items={galleryItems(g, true)} aspect={g.layout === 'portrait' ? 'aspect-[3/4]' : undefined} />}
       </div>
     </section>
     {g.offer && (

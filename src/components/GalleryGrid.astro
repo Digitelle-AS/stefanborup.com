@@ -3,12 +3,15 @@
 // aspect set (portrait galleries): fixed-ratio grid. Otherwise: masonry columns.
 import Icon from './Icon.astro';
 import type { GalleryItem } from '../lib/content';
-interface Props { items: GalleryItem[]; aspect?: string; hidden?: boolean; tab?: string }
-const { items, aspect, hidden = false, tab } = Astro.props;
+// fold: show the first row plus a faded start of the next, with a button that expands the rest.
+interface Props { items: GalleryItem[]; aspect?: string; hidden?: boolean; tab?: string; fold?: boolean }
+const { items, aspect, hidden = false, tab, fold = false } = Astro.props;
+const folded = fold && items.length > 3;
 const lightboxData = JSON.stringify(items.map((i) => ({ src: i.full, title: i.title, description: i.description, category: i.category })));
 ---
 <div data-gallery={lightboxData} data-tab-panel={tab} hidden={hidden}>
   {items.length === 0 ? <p class="text-center py-20 text-muted-foreground">Ingen bilder ennå.</p> : (
+    <div data-fold={folded ? '' : undefined} class:list={folded && ['gfold', 'is-folded']}>
     <div class={aspect ? 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8' : 'columns-1 sm:columns-2 gap-4 md:gap-8 [column-fill:_balance]'}>
       {items.map((item, index) => {
         const button = (
@@ -26,13 +29,69 @@ const lightboxData = JSON.stringify(items.map((i) => ({ src: i.full, title: i.ti
         return aspect ? button : <div class="mb-4 md:mb-8 break-inside-avoid">{button}</div>;
       })}
     </div>
+    </div>
   )}
+  {folded && (
+    <button type="button" class="gfold-btn" data-fold-btn>
+      <span>Se alle bilder</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+    </button>
+  )}
+  {folded && <noscript><style is:inline>{`.gfold.is-folded{max-height:none!important}.gfold.is-folded::after,.gfold-btn{display:none!important}`}</style></noscript>}
 </div>
+<style>
+  .gfold { position: relative; }
+  .gfold.is-folded { overflow: hidden; max-height: 90vh; }
+  .gfold.is-folded::after {
+    content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 180px; pointer-events: none;
+    background: linear-gradient(to bottom, hsl(var(--background) / 0), hsl(var(--background)) 85%);
+  }
+  .gfold-btn {
+    display: flex; flex-direction: column; align-items: center; gap: 0.35rem;
+    position: relative; z-index: 2; margin: -2.5rem auto 0; padding: 0.5rem 1rem;
+    background: none; border: 0; cursor: pointer; color: hsl(var(--gold));
+    font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase;
+  }
+  .gfold-btn svg { width: 28px; height: 28px; transition: transform 0.2s; }
+  .gfold-btn:hover svg { transform: translateY(3px); }
+  .gfold-btn:focus-visible { outline: 2px solid hsl(var(--gold)); outline-offset: 2px; }
+</style>
 <script>
   import { openLightbox } from '../scripts/lightbox.ts';
   document.querySelectorAll<HTMLElement>('[data-gallery]').forEach((gallery) => {
     const images = JSON.parse(gallery.dataset.gallery!);
     gallery.querySelectorAll<HTMLButtonElement>('button[data-index]').forEach((btn) =>
       btn.addEventListener('click', () => openLightbox(images, Number(btn.dataset.index), btn)));
+  });
+
+  // Folded galleries: clip to the first row plus the start of the next one.
+  document.querySelectorAll<HTMLElement>('[data-fold]').forEach((grid) => {
+    const more = grid.closest('[data-gallery]')!.querySelector<HTMLButtonElement>('[data-fold-btn]');
+    const items = [...grid.querySelectorAll<HTMLButtonElement>('button[data-index]')];
+    const unfold = () => {
+      grid.classList.remove('is-folded');
+      grid.style.maxHeight = '';
+      more?.remove();
+    };
+    const measure = () => {
+      if (!grid.classList.contains('is-folded') || !items.length) return;
+      const top = items[0].getBoundingClientRect().top;
+      const firstRow = items.filter((b) => Math.abs(b.getBoundingClientRect().top - top) < 4);
+      const bottom = Math.max(...firstRow.map((b) => b.getBoundingClientRect().bottom));
+      const height = Math.round(bottom - grid.getBoundingClientRect().top + 150);
+      if (grid.scrollHeight <= height + 100) unfold();
+      else grid.style.maxHeight = `${height}px`;
+    };
+    more?.addEventListener('click', unfold);
+    // Keyboard users who tab into a clipped image get the whole gallery.
+    grid.addEventListener('focusin', (e) => {
+      if (!grid.classList.contains('is-folded')) return;
+      const r = (e.target as HTMLElement).getBoundingClientRect();
+      if (r.top > grid.getBoundingClientRect().bottom - 150) unfold();
+    });
+    items.slice(0, 3).forEach((b) => b.querySelector('img')?.addEventListener('load', measure));
+    window.addEventListener('load', measure);
+    window.addEventListener('resize', measure);
+    measure();
   });
 </script>
