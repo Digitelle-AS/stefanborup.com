@@ -36,7 +36,7 @@
   "steps": {
     "heading": "Slik foregår en eventfotografering",
     "items": [
-      "Du fyller ut [bestillingsskjemaet](/#kontakt) og velger datoen for arrangementet.",
+      "Du fyller ut [bestillingsskjemaet](/bestilling) og velger datoen for arrangementet.",
       "Jeg tar kontakt, og vi går gjennom programmet og hva som er viktigst å få med.",
       "Jeg fotograferer og filmer arrangementet, slik vi har avtalt.",
       "Du får de ferdige bildene, og filmene hvis du har bestilt det."
@@ -56,7 +56,7 @@
     "items": [
       {
         "q": "Hva koster en eventfotograf?",
-        "a": "Det avhenger av hvor lenge arrangementet varer, hvor det holdes, hvor mange bilder du trenger, og om du også vil ha film. Fortell om arrangementet i [bestillingsskjemaet](/#kontakt), så tar jeg kontakt og gir deg en pris."
+        "a": "Det avhenger av hvor lenge arrangementet varer, hvor det holdes, hvor mange bilder du trenger, og om du også vil ha film. Fortell om arrangementet i [bestillingsskjemaet](/bestilling), så tar jeg kontakt og gir deg en pris."
       },
       {
         "q": "Hvor lenge bør fotografen være der?",
@@ -72,7 +72,7 @@
       },
       {
         "q": "Hvordan bestiller jeg?",
-        "a": "Velg datoen i [bestillingsskjemaet](/#kontakt) og «Andre oppdrag» som fotopakke. Skriv hva slags arrangement det er, hvor det holdes, omtrent hvor lenge det varer, og om du vil ha foto, film eller begge deler."
+        "a": "Velg datoen i [bestillingsskjemaet](/bestilling) og «Andre oppdrag» som fotopakke. Skriv hva slags arrangement det er, hvor det holdes, omtrent hvor lenge det varer, og om du vil ha foto, film eller begge deler."
       }
     ]
   },
