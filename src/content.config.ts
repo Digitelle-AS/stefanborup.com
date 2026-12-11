@@ -29,6 +29,14 @@ const galleries = defineCollection({
     seoTitle: z.string().default(''),
     seoDescription: z.string().default(''),
     images: z.array(image.extend({ key: z.string(), caption: z.string().optional() })),
+    // Optional service-page sections. Each one is shown only when it has content.
+    // Texts may hold links written as [text](/path).
+    h1: z.string().default(''),
+    steps: z.object({ heading: z.string(), items: z.array(z.string()) }).optional(),
+    local: z.object({ heading: z.string(), text: z.string() }).optional(),
+    band: image.optional(),
+    quote: z.object({ quote: z.string(), author: z.string(), role: z.string().default('') }).optional(),
+    faq: z.object({ heading: z.string(), items: z.array(z.object({ q: z.string(), a: z.string() })) }).optional(),
   }),
 });
 

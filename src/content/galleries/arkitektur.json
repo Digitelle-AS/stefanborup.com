@@ -7,7 +7,7 @@
     "src": "/images/published/seed/arkitektur.webp",
     "thumb": "/images/published/seed/arkitektur.webp"
   },
-  "intro": "Arkitekturfotografi handler om mer enn å dokumentere bygninger – det handler om å fange lys, linjer og atmosfære. Stefan kombinerer teknisk presisjon med kunstnerisk blikk for å skape bilder som fremhever arkitekturens essens.",
+  "intro": "Arkitekturfotografi handler om mer enn å dokumentere bygninger – det handler om å fange lys, linjer og atmosfære. Jeg kombinerer teknisk presisjon med kunstnerisk blikk for å skape bilder som fremhever arkitekturens essens.",
   "images": [
     {
       "alt": "Moderne kontorbygg",
@@ -32,10 +32,45 @@
   "ctaText": "Ta kontakt for å diskutere ditt prosjekt. Enten det er interiør, eksteriør eller detaljer – jeg hjelper deg med å fange bygningens beste sider.",
   "visible": true,
   "ctaLabel": "Ta kontakt",
-  "seoTitle": "Arkitekturfotografi | Stefan Borup Foto",
+  "seoTitle": "Arkitekturfotograf i Lillestrøm | Stefan Borup Foto",
   "ctaHeading": "Interessert i arkitekturfotografi?",
-  "heroSubtitle": "Med fokus på detaljer leveres det vakre bilder til veggen din. Høy kvalitets bilder som gjør at du kan få det i akkurat den størrelse du ønsker.",
+  "heroSubtitle": "Med fokus på detaljer leveres det vakre bilder til veggen din. Alle bilder er i høy kvalitet, så du kan få dem i akkurat den størrelsen du ønsker.",
   "introHeading": "Fang bygningers sjel",
-  "seoDescription": "Profesjonell arkitekturfotografi som fanger bygningers essens og detaljer. Vakre bilder til veggen din i høyeste kvalitet.",
-  "order": 2
+  "seoDescription": "Arkitekturfoto av interiør, eksteriør og detaljer, med blikk for lys og linjer. Se eksempler og fortell meg om prosjektet ditt.",
+  "order": 2,
+  "h1": "Arkitekturfotograf i Lillestrøm",
+  "steps": {
+    "heading": "Slik foregår en arkitekturfotografering",
+    "items": [
+      "Du fyller ut [bestillingsskjemaet](/bestilling) og forteller om bygget og hva bildene skal brukes til.",
+      "Jeg tar kontakt. Lys og vær betyr mye for arkitekturbilder, og vi avtaler derfor tidspunktet nøye.",
+      "Jeg fotograferer bygget.",
+      "Du får de ferdige bildene."
+    ]
+  },
+  "local": {
+    "heading": "Arkitekturfoto i Lillestrøm og omegn",
+    "text": "Jeg har base i Lillestrøm og har fotografert i over 15 år. Jeg fotograferer bygg og interiør i Lillestrøm og resten av Romerike.\n\nGjelder det en bolig? Se boligfoto."
+  },
+  "band": {
+    "src": "/images/band/arkitektur.webp",
+    "alt": "Baderom med opplyst speil og glasslampe"
+  },
+  "faq": {
+    "heading": "Vanlige spørsmål om arkitekturfoto",
+    "items": [
+      {
+        "q": "Hva koster arkitekturfotografering?",
+        "a": "Det avhenger av hvor stort bygget er, hva som skal fotograferes og hvor mange bilder du trenger. Fortell om prosjektet i [bestillingsskjemaet](/bestilling), så tar jeg kontakt og gir deg en pris."
+      },
+      {
+        "q": "Hvorfor betyr lyset så mye?",
+        "a": "Lyset bestemmer hvordan et bygg ser ut på bilde. Det samme bygget kan se helt ulikt ut om morgenen og om kvelden. Derfor velger vi tidspunktet med omhu."
+      },
+      {
+        "q": "Hvordan bestiller jeg?",
+        "a": "Fyll ut [bestillingsskjemaet](/bestilling) med adressen til stedet, og velg «Andre oppdrag» som fotopakke."
+      }
+    ]
+  }
 }

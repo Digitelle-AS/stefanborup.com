@@ -7,7 +7,7 @@
     "src": "/images/published/seed/produktbilder.webp",
     "thumb": "/images/published/seed/produktbilder.webp"
   },
-  "intro": "Med fokus på detaljer leverer Stefan produktfotografier av høyeste kvalitet, som fremhever dine produkter på en måte som appellerer til kundene. Fra enkle packshots til kreative stilleben – alle produkter fortjener å bli vist fra sin beste side.",
+  "intro": "Med fokus på detaljer leverer jeg produktfotografier som fremhever dine produkter og appellerer til kundene. Fra enkle packshots til kreative stilleben – alle produkter fortjener å bli vist fra sin beste side.",
   "images": [
     {
       "alt": "Kosmetikk serie",
@@ -26,10 +26,49 @@
   "ctaText": "Ta kontakt for å diskutere ditt prosjekt. Enten det er e-handel, katalog eller markedsføring – jeg sørger for at produktene dine skiller seg ut.",
   "visible": true,
   "ctaLabel": "Ta kontakt",
-  "seoTitle": "Produktbilder | Stefan Borup Foto",
+  "seoTitle": "Produktfotograf i Lillestrøm | Stefan Borup Foto",
   "ctaHeading": "Trenger du produktbilder?",
   "heroSubtitle": "Gode produktbilder utgjør ofte forskjellen når en kunde skal kjøpe noe. Hos meg får du alltid bilder av høyeste kvalitet.",
   "introHeading": "Bilder som selger",
-  "seoDescription": "Produktfotografi av høyeste kvalitet som fremhever dine produkter og selger.",
-  "order": 1
+  "seoDescription": "Produktbilder til nettbutikk, katalog og annonser, både packshots og stilleben. Jeg bruker tid på lys og detaljer. Se eksempler og send en forespørsel.",
+  "order": 1,
+  "h1": "Produktfotograf i Lillestrøm",
+  "steps": {
+    "heading": "Slik foregår en produktfotografering",
+    "items": [
+      "Du fyller ut [bestillingsskjemaet](/bestilling) og forteller hva du selger, hvor bildene skal brukes og hvor mange produkter det gjelder.",
+      "Jeg tar kontakt. Jeg vil gjerne forstå hva du ser for deg før vi setter i gang, så vi snakker om uttrykk, tidspunkt og pris.",
+      "Jeg fotograferer produktene.",
+      "Du får de ferdige bildene."
+    ]
+  },
+  "local": {
+    "heading": "Produktfoto i Lillestrøm og omegn",
+    "text": "Jeg har base i Lillestrøm og har fotografert i over 15 år, for både store bedrifter og små oppstartsbedrifter. Jeg tar oppdrag i Lillestrøm og resten av Romerike.\n\nTrenger du også bilder av menneskene bak produktene? Se [portretter og miljøbilder](/portretter)."
+  },
+  "band": {
+    "src": "/images/published/seed/klokke.jpg",
+    "alt": "Armbåndsur med blå urskive"
+  },
+  "faq": {
+    "heading": "Vanlige spørsmål om produktbilder",
+    "items": [
+      {
+        "q": "Hvor mye koster produktbilder hos en fotograf?",
+        "a": "Det avhenger av hvor mange produkter det gjelder, hvor mange bilder du trenger av hvert produkt og hvilket uttrykk du ønsker. Fortell hva du trenger i [bestillingsskjemaet](/bestilling), så tar jeg kontakt og gir deg en pris for ditt oppdrag."
+      },
+      {
+        "q": "Hva er forskjellen på packshots og stilleben?",
+        "a": "Et packshot viser produktet alene på en ren, nøytral bakgrunn. Det er den typen bilde de fleste nettbutikker bruker. Et stillebenbilde viser produktet i et miljø, og brukes ofte i annonser, på sosiale medier og i kataloger."
+      },
+      {
+        "q": "Hvor kan jeg bruke produktbildene?",
+        "a": "Både på nett og på trykk. Fortell hvor bildene skal brukes, så tar jeg bildene med det i tankene."
+      },
+      {
+        "q": "Hvordan bestiller jeg?",
+        "a": "Fyll ut [bestillingsskjemaet](/bestilling) og velg «Andre oppdrag» som fotopakke. Det du vil fortelle om produktene, skriver du i feltet «Spesielle ønsker eller kommentarer»."
+      }
+    ]
+  }
 }

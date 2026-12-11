@@ -22,6 +22,12 @@ export type Gallery = {
   cover: Img; heroSubtitle: string; introHeading: string; intro: string;
   ctaHeading: string; ctaText: string; ctaLabel: string; seoTitle: string; seoDescription: string;
   images: GalleryImage[];
+  h1?: string;
+  steps?: { heading: string; items: string[] };
+  local?: { heading: string; text: string };
+  band?: Img;
+  quote?: { quote: string; author: string; role: string };
+  faq?: { heading: string; items: { q: string; a: string }[] };
 };
 
 export type SyncedGallery = { slug: string; name: string; order: number; cover: Img | null; images: GalleryImage[] };
