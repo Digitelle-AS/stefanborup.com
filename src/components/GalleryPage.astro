@@ -54,6 +54,17 @@ const description = g.seoDescription || g.heroSubtitle || g.intro.slice(0, 155);
         </div>
       </section>
     )}
+    {g.extra?.map((e) => (
+      <section class="pb-16 md:pb-24">
+        <div class="container-custom max-w-3xl">
+          <h2 class="heading-md text-gold mb-6">{e.heading}</h2>
+          <div class="space-y-4">
+            {paragraphs(e.text).map((p) => <p class="body-md text-muted-foreground" set:html={richText(p)} />)}
+          </div>
+          {e.video && <video class="service-video" controls playsinline preload="none" poster={e.video.poster} aria-label={e.video.label}><source src={e.video.src} type="video/mp4" /></video>}
+        </div>
+      </section>
+    ))}
     {g.steps && g.steps.items.length > 0 && (
       <section class="py-16 md:py-24 bg-dark-surface">
         <div class="container-custom max-w-3xl">
@@ -131,6 +142,7 @@ const description = g.seoDescription || g.heroSubtitle || g.intro.slice(0, 155);
     .faq summary { cursor: default; pointer-events: none; }
     .faq-mark { display: none; }
   }
+  .service-video { display: block; width: 100%; aspect-ratio: 16 / 9; margin-top: 2rem; background: #000; }
 </style>
 <script>
   // From tablet width the answers stay open; on mobile they open on tap.

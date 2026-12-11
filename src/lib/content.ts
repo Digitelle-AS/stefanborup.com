@@ -15,7 +15,7 @@ function readSyncedData(): SyncedData | null {
 }
 
 /** Slugs that have their own top-level URL on the live site. */
-export const RESERVED_GALLERY_SLUGS = ['arkitektur', 'produktbilder', 'portretter', 'boligfoto'];
+export const RESERVED_GALLERY_SLUGS = ['arkitektur', 'produktbilder', 'portretter', 'boligfoto', 'eventfoto'];
 
 /** Same rule as the original router: reserved slugs at /<slug>, others at /galleri/<slug>. */
 export const galleryHref = (slug: string) =>

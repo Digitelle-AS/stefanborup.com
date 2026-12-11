@@ -20,7 +20,7 @@ const ASPECT = 4 / 5;
 const manifest: Record<string, string> = {};
 
 /** The seed images used as top images: the front-page slides and the service page covers. */
-const TOP_IMAGES = ['hero-1.webp', 'hero-2.webp', 'hero-3.webp', 'arkitektur.webp', 'produktbilder.webp'];
+const TOP_IMAGES = ['hero-1.webp', 'hero-2.webp', 'hero-3.webp', 'arkitektur.webp', 'produktbilder.webp', 'events.webp'];
 
 for (const file of readdirSync(DIR).filter((f) => TOP_IMAGES.includes(f)).sort()) {
   const input = join(DIR, file);

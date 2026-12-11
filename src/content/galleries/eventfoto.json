@@ -1,0 +1,82 @@
+{
+  "id": "eventfoto",
+  "name": "Events",
+  "slug": "eventfoto",
+  "order": 4,
+  "visible": true,
+  "layout": "natural",
+  "cover": {
+    "alt": "Gjester med glass i hånden på en fest",
+    "src": "/images/published/seed/events.webp",
+    "thumb": "/images/published/seed/events.webp"
+  },
+  "images": [],
+  "seoTitle": "Eventfoto og film i Lillestrøm | Stefan Borup Foto",
+  "seoDescription": "Foto og film fra konferanser, seminarer og firmafester. Fortell meg om arrangementet, så avtaler vi hva jeg skal fotografere og filme.",
+  "heroSubtitle": "Jeg fotograferer og filmer konferanser, seminarer, firmafester og andre arrangementer for bedrifter.",
+  "introHeading": "Bilder og film du kan bruke etter arrangementet",
+  "intro": "Et arrangement kan ta lang tid å planlegge, og er ofte over på noen timer. Bildene er det som blir igjen, og er fine å bruke på nettsiden, i sosiale medier, i nyhetsbrevet og når du inviterer til neste arrangement.\n\nMange synes det er uvant å bli fotografert. Jeg gjør mitt for at folk skal glemme kameraet og være seg selv, så bildene viser stemningen på autentisk vis.",
+  "offer": {
+    "heading": "Hva du får",
+    "text": "Du får bilder av det som skjer, av gjestene og av lokalet og detaljene du har brukt tid på. Skal noen fotograferes sammen, for eksempel ledergruppen eller foredragsholderne, setter vi av tid til det i programmet.",
+    "listIntro": "",
+    "list": []
+  },
+  "extra": [
+    {
+      "heading": "Film fra arrangementet",
+      "text": "Vil du ha film, avtaler vi hva jeg skal filme, for eksempel foredragene, gjestene og lokalet. Du får en ferdig film, klar til å legge ut.",
+      "video": {
+        "src": "/videos/eventfilm.mp4",
+        "poster": "/videos/eventfilm.jpg",
+        "label": "Film fra en konferanse"
+      }
+    }
+  ],
+  "steps": {
+    "heading": "Slik foregår en eventfotografering",
+    "items": [
+      "Du fyller ut [bestillingsskjemaet](/bestilling) og velger datoen for arrangementet.",
+      "Jeg tar kontakt, og vi går gjennom programmet og hva som er viktigst å få med.",
+      "Jeg fotograferer og filmer arrangementet, slik vi har avtalt.",
+      "Du får de ferdige bildene, og filmene hvis du har bestilt det."
+    ]
+  },
+  "local": {
+    "heading": "Eventfoto og film i Lillestrøm og omegn",
+    "text": "Jeg har base i Lillestrøm og har over 15 års erfaring som fotograf. Jeg tar oppdrag på arrangementer i Lillestrøm og resten av Romerike.\n\nTrenger du film til noe annet, se film. Trenger du nye bilder av de ansatte, se [portretter og miljøbilder](/portretter)."
+  },
+  "quote": {
+    "quote": "Stefan er like profesjonell som han er kunstnerisk. Han har en utrolig evne til å trekke magi ut av øyeblikket og virkelig fange den unike essensen av mennesker.",
+    "author": "Janick Løwe",
+    "role": "Business & Performance Coach"
+  },
+  "faq": {
+    "heading": "Vanlige spørsmål om foto og film fra arrangementer",
+    "items": [
+      {
+        "q": "Hva koster en eventfotograf?",
+        "a": "Det avhenger av hvor lenge arrangementet varer, hvor det holdes, hvor mange bilder du trenger, og om du også vil ha film. Fortell om arrangementet i [bestillingsskjemaet](/bestilling), så tar jeg kontakt og gir deg en pris."
+      },
+      {
+        "q": "Hvor lenge bør fotografen være der?",
+        "a": "Det kommer an på programmet. Noen trenger bilder av åpningen og talene, andre vil ha med hele dagen eller kvelden. Det avtaler vi før arrangementet."
+      },
+      {
+        "q": "Kan vi få både bilder og film fra samme arrangement?",
+        "a": "Ja. Da planlegger vi på forhånd hva som skal fotograferes, og hva som skal filmes."
+      },
+      {
+        "q": "Hva bør jeg sende deg før arrangementet?",
+        "a": "Programmet med tidspunkter og navnet på en kontaktperson som er der på dagen. Er det noen det er særlig viktig å få bilder av, for eksempel talere eller spesielle gjester, er det fint å vite på forhånd."
+      },
+      {
+        "q": "Hvordan bestiller jeg?",
+        "a": "Velg datoen i [bestillingsskjemaet](/bestilling) og «Andre oppdrag» som fotopakke. Skriv hva slags arrangement det er, hvor det holdes, omtrent hvor lenge det varer, og om du vil ha foto, film eller begge deler."
+      }
+    ]
+  },
+  "ctaHeading": "Skal du ha et arrangement?",
+  "ctaText": "Send meg datoen og noen ord om arrangementet, så tar jeg kontakt.",
+  "ctaLabel": "Bestill eventfotograf"
+}
