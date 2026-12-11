@@ -5,13 +5,16 @@ import { mobileHero, mobileHeroMedia } from '../lib/mobile-hero';
 import { paragraphs, galleryItems } from '../lib/content';
 import { richText } from '../lib/rich';
 import Icon from './Icon.astro';
+import { serviceSchema, jsonLd } from '../lib/schema';
 import type { CollectionEntry } from 'astro:content';
 interface Props { gallery: CollectionEntry<'galleries'>['data'] }
 const { gallery: g } = Astro.props;
 const title = g.seoTitle || `${g.name} | Stefan Borup Foto`;
 const description = g.seoDescription || g.heroSubtitle || g.intro.slice(0, 155);
+const service = jsonLd(serviceSchema(Astro.site!, Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/', g.name, description));
 ---
 <Layout title={title} description={description}>
+  <script slot="head" type="application/ld+json" set:html={service} />
   <main>
     <section class="relative h-[75vh] min-h-[460px] flex items-end overflow-hidden">
       <div class="absolute inset-0">
