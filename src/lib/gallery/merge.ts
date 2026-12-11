@@ -23,6 +23,10 @@ export type Gallery = {
   ctaHeading: string; ctaText: string; ctaLabel: string; seoTitle: string; seoDescription: string;
   images: GalleryImage[];
   h1?: string;
+  offer?: { heading: string; text: string; listIntro: string; list: string[] };
+  takeImages?: { from: string; keys: string[] };
+  coverKey?: string;
+  bandKey?: string;
   steps?: { heading: string; items: string[] };
   local?: { heading: string; text: string };
   band?: Img;
@@ -61,7 +65,30 @@ export function mergeGalleries(json: Gallery[], synced: SyncedData | null): Gall
     if (!s) return { ...j, images: [] };
     return { ...j, images: s.images, cover: s.cover ?? j.cover };
   });
+  if (synced) applyTakenImages(services);
   const after = Math.max(-1, ...json.map((j) => j.order)) + 1;
   const extra = active.filter((s) => !json.some((j) => matches(j, s))).map((s, i) => ({ ...defaults(s), order: after + i }));
   return [...services.filter((g) => g.visible).sort((a, b) => a.order - b.order), ...extra];
+}
+
+/**
+ * A service with `takeImages` shows the listed images from another service's folder (in the listed
+ * order, before any images of its own) and the other service stops showing them. `coverKey` and
+ * `bandKey` then pick its top image and full-width image. Keys that no longer exist are skipped.
+ */
+function applyTakenImages(services: Gallery[]) {
+  for (const g of services) {
+    if (!g.takeImages) continue;
+    const from = services.find((s) => s.slug === g.takeImages!.from);
+    if (!from || from === g) continue;
+    const taken = g.takeImages.keys.map((k) => from.images.find((i) => i.key === k)).filter((i): i is GalleryImage => !!i);
+    const keys = new Set(taken.map((i) => i.key));
+    from.images = from.images.filter((i) => !keys.has(i.key));
+    g.images = [...taken, ...g.images.filter((i) => !keys.has(i.key))];
+    const pick = (key?: string) => g.images.find((i) => i.key === key);
+    const cover = pick(g.coverKey);
+    if (cover) g.cover = { src: cover.src, thumb: cover.thumb, alt: cover.alt };
+    const band = pick(g.bandKey);
+    if (band) g.band = { src: band.src, thumb: band.thumb, alt: band.alt };
+  }
 }

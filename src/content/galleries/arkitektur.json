@@ -38,7 +38,6 @@
   "introHeading": "Fang bygningers sjel",
   "seoDescription": "Arkitekturfoto av interiør, eksteriør og detaljer, med blikk for lys og linjer. Se eksempler og fortell meg om prosjektet ditt.",
   "order": 2,
-  "h1": "Arkitekturfotograf i Lillestrøm",
   "steps": {
     "heading": "Slik foregår en arkitekturfotografering",
     "items": [
@@ -50,7 +49,7 @@
   },
   "local": {
     "heading": "Arkitekturfoto i Lillestrøm og omegn",
-    "text": "Jeg har base i Lillestrøm og har fotografert i over 15 år. Jeg fotograferer bygg og interiør i Lillestrøm og resten av Romerike.\n\nGjelder det en bolig? Se boligfoto."
+    "text": "Jeg har base i Lillestrøm og har fotografert i over 15 år. Jeg fotograferer bygg og interiør i Lillestrøm og resten av Romerike.\n\nGjelder det en bolig? Se [boligfoto](/boligfoto)."
   },
   "band": {
     "src": "/images/band/arkitektur.webp",

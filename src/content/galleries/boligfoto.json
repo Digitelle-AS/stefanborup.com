@@ -1,0 +1,81 @@
+{
+  "id": "boligfoto",
+  "name": "Boligfoto",
+  "slug": "boligfoto",
+  "order": 3,
+  "visible": true,
+  "layout": "natural",
+  "cover": {
+    "alt": "",
+    "src": "/images/published/seed/arkitektur.webp",
+    "thumb": "/images/published/seed/arkitektur.webp"
+  },
+  "takeImages": {
+    "from": "arkitektur",
+    "keys": [
+      "5502fec579423e7e",
+      "92812602517db48b",
+      "c8d9d87c9a0df2b0",
+      "d35c2e283c32587a",
+      "b914789ebe75a448",
+      "a18d7832c6f3f52c",
+      "def6764df8f290e8"
+    ]
+  },
+  "coverKey": "92812602517db48b",
+  "bandKey": "def6764df8f290e8",
+  "images": [],
+  "seoTitle": "Boligfotograf i Lillestrøm | Stefan Borup Foto",
+  "seoDescription": "Boligfoto av leiligheter, rekkehus og eneboliger, for meglere og private. Kveldsfoto, drone og plantegning som tillegg. Bestill i skjemaet.",
+  "heroSubtitle": "Boligfoto for eiendomsmeglere og private. Jeg fotograferer leiligheter, rekkehus, tomannsboliger og eneboliger.",
+  "introHeading": "Boligfoto som gir et godt førsteinntrykk",
+  "intro": "Bildene er ofte det første folk ser av boligen, enten den skal selges eller leies ut. Jeg bruker tid på lys og vinkler, så rommene vises fra sin beste side.",
+  "offer": {
+    "heading": "Hva du får",
+    "text": "Du velger fotopakke etter boligtype: leilighet, rekkehus eller tomannsbolig, eller enebolig. Trenger du bare bilder av fasaden, kan du bestille det alene.",
+    "listIntro": "Du kan legge til dette:",
+    "list": [
+      "Kveldsfoto med 7–10 bilder",
+      "Kveldsfoto av hele boligen",
+      "Dronefoto",
+      "Plantegning"
+    ]
+  },
+  "steps": {
+    "heading": "Slik foregår en boligfotografering",
+    "items": [
+      "Du fyller ut [bestillingsskjemaet](/bestilling). Velg dato, boligtype og eventuelle tillegg, og skriv inn adressen.",
+      "Jeg tar kontakt for å avtale nærmere detaljer.",
+      "Jeg kommer og fotograferer boligen.",
+      "Du får de ferdige bildene."
+    ]
+  },
+  "local": {
+    "heading": "Boligfoto i Lillestrøm og omegn",
+    "text": "Jeg har base i Lillestrøm og fotograferer boliger i Lillestrøm og resten av Romerike.\n\nJeg tilbyr også [arkitekturfoto](/arkitektur)."
+  },
+  "faq": {
+    "heading": "Vanlige spørsmål om boligfoto",
+    "items": [
+      {
+        "q": "Hva koster en boligfotograf?",
+        "a": "Det avhenger av boligtype og hvilke tillegg du velger. Fortell hva du trenger i [bestillingsskjemaet](/bestilling), så tar jeg kontakt og gir deg en pris."
+      },
+      {
+        "q": "Hva er kveldsfoto?",
+        "a": "Bilder av boligen tatt om kvelden, når det er lys i vinduene."
+      },
+      {
+        "q": "Hvordan forbereder jeg boligen til fotografering?",
+        "a": "Gjør rommene klare slik du vil at de skal se ut på bildene. Rydd for eksempel bort det som ligger framme på benker og bord, og slå på lyset i alle rom. Har du spesielle ønsker, skriver du dem i feltet «Spesielle ønsker eller kommentarer» i [bestillingsskjemaet](/bestilling)."
+      },
+      {
+        "q": "Jeg er megler. Hvordan bestiller jeg for en selger?",
+        "a": "Fyll ut [bestillingsskjemaet](/bestilling) med adressen til boligen. Under «Info om selger/oppdrag» legger du inn oppdragsnummer og selgers navn, e-post og telefon."
+      }
+    ]
+  },
+  "ctaHeading": "Trenger du boligfotograf?",
+  "ctaText": "Fyll ut bestillingsskjemaet, så tar jeg kontakt for å avtale tid.",
+  "ctaLabel": "Bestill boligfoto"
+}

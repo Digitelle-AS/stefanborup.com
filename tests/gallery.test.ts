@@ -260,3 +260,22 @@ test('richText: escapes text and turns [text](/path) into links', async () => {
   assert.equal(richText('[x](javascript:alert(1))'), '[x](javascript:alert(1))');
   assert.equal(plainText('Se [produktbilder](/produktbilder).'), 'Se produktbilder.');
 });
+
+test('mergeGalleries: takeImages moves images by key from another service', () => {
+  const img = (key: string) => ({ key, src: `/g/${key}-2560.webp`, thumb: `/g/${key}-900.webp`, alt: key });
+  const base = { visible: true, layout: 'natural' as const, cover: { src: '/c.webp', alt: '' }, heroSubtitle: '', introHeading: '', intro: '', ctaHeading: '', ctaText: '', ctaLabel: '', seoTitle: '', seoDescription: '', images: [] };
+  const json: Gallery[] = [
+    { ...base, slug: 'arkitektur', name: 'Arkitektur', order: 0 },
+    { ...base, slug: 'boligfoto', name: 'Boligfoto', order: 1, takeImages: { from: 'arkitektur', keys: ['c', 'a', 'gone'] }, coverKey: 'a', bandKey: 'c' },
+  ];
+  const synced: SyncedData = { syncedAt: '', galleries: [{ slug: 'arkitektur', name: 'Arkitektur', order: 0, cover: null, images: [img('a'), img('b'), img('c')] }] };
+  const out = mergeGalleries(json, synced);
+  assert.deepEqual(out[0].images.map((i) => i.key), ['b']);
+  assert.deepEqual(out[1].images.map((i) => i.key), ['c', 'a']);
+  assert.equal(out[1].cover.src, '/g/a-2560.webp');
+  assert.equal(out[1].band?.src, '/g/c-2560.webp');
+  // Without synced data nothing moves and the JSON cover stays.
+  const local = mergeGalleries(json, null);
+  assert.equal(local[1].images.length, 0);
+  assert.equal(local[1].cover.src, '/c.webp');
+});

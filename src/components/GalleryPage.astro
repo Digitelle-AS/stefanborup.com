@@ -39,9 +39,21 @@ const description = g.seoDescription || g.heroSubtitle || g.intro.slice(0, 155);
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-10">
         {g.images.length === 0
           ? <p class="text-center text-muted-foreground py-20">Nye bilder kommer snart.</p>
-          : <GalleryGrid items={galleryItems(g, true)} aspect={g.layout === 'portrait' ? 'aspect-[3/4]' : undefined} />}
+          : <GalleryGrid fold items={galleryItems(g, true)} aspect={g.layout === 'portrait' ? 'aspect-[3/4]' : undefined} />}
       </div>
     </section>
+    {g.offer && (
+      <section class="pb-16 md:pb-24">
+        <div class="container-custom max-w-3xl">
+          <h2 class="heading-md text-gold mb-6">{g.offer.heading}</h2>
+          <div class="space-y-4">
+            {paragraphs(g.offer.text).map((p) => <p class="body-md text-muted-foreground" set:html={richText(p)} />)}
+            {g.offer.listIntro && <p class="body-md text-muted-foreground">{g.offer.listIntro}</p>}
+            {g.offer.list.length > 0 && <ul class="offer-list body-md text-muted-foreground">{g.offer.list.map((i) => <li>{i}</li>)}</ul>}
+          </div>
+        </div>
+      </section>
+    )}
     {g.steps && g.steps.items.length > 0 && (
       <section class="py-16 md:py-24 bg-dark-surface">
         <div class="container-custom max-w-3xl">
@@ -105,6 +117,9 @@ const description = g.seoDescription || g.heroSubtitle || g.intro.slice(0, 155);
   .steps li { position: relative; padding: 0 0 1.5rem 1.75rem; }
   .steps li:last-child { padding-bottom: 0.25rem; }
   .steps li::before { content: ''; position: absolute; left: -5px; top: 0.45rem; width: 9px; height: 9px; border-radius: 50%; background: hsl(var(--gold)); }
+  .offer-list { list-style: none; margin: 0; padding: 0; }
+  .offer-list li { position: relative; padding: 0.2rem 0 0.2rem 1.25rem; }
+  .offer-list li::before { content: ''; position: absolute; left: 0; top: 0.8rem; width: 6px; height: 6px; border-radius: 50%; background: hsl(var(--gold)); }
   .band { display: block; height: 60vh; min-height: 260px; max-height: 600px; }
   /* Questions: closed until tapped on mobile, always open from tablet width (script below). */
   .faq summary { display: flex; justify-content: space-between; gap: 1rem; cursor: pointer; list-style: none; }

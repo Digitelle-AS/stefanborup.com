@@ -15,7 +15,7 @@ function readSyncedData(): SyncedData | null {
 }
 
 /** Slugs that have their own top-level URL on the live site. */
-export const RESERVED_GALLERY_SLUGS = ['arkitektur', 'produktbilder', 'portretter'];
+export const RESERVED_GALLERY_SLUGS = ['arkitektur', 'produktbilder', 'portretter', 'boligfoto'];
 
 /** Same rule as the original router: reserved slugs at /<slug>, others at /galleri/<slug>. */
 export const galleryHref = (slug: string) =>
@@ -23,7 +23,13 @@ export const galleryHref = (slug: string) =>
 
 export async function getGalleries() {
   const all = await getCollection('galleries');
-  return mergeGalleries(all.map((g) => g.data), readSyncedData());
+  const galleries = mergeGalleries(all.map((g) => g.data), readSyncedData());
+  // A top image or full-width image picked by key gets the hand-written description as alt text.
+  for (const g of galleries) {
+    if (g.coverKey && DESCRIPTIONS[g.coverKey] && g.images.some((i) => i.key === g.coverKey)) g.cover = { ...g.cover, alt: DESCRIPTIONS[g.coverKey] };
+    if (g.bandKey && g.band && DESCRIPTIONS[g.bandKey] && g.images.some((i) => i.key === g.bandKey)) g.band = { ...g.band, alt: DESCRIPTIONS[g.bandKey] };
+  }
+  return galleries;
 }
 
 export async function getSite() {
