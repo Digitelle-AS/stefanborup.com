@@ -23,6 +23,7 @@ export type Gallery = {
   ctaHeading: string; ctaText: string; ctaLabel: string; seoTitle: string; seoDescription: string;
   images: GalleryImage[];
   h1?: string;
+  extra?: { heading: string; text: string; video?: { src: string; poster: string; label: string } }[];
   offer?: { heading: string; text: string; listIntro: string; list: string[] };
   takeImages?: { from: string; keys: string[] };
   coverKey?: string;

@@ -32,6 +32,7 @@ const galleries = defineCollection({
     // Optional service-page sections. Each one is shown only when it has content.
     // Texts may hold links written as [text](/path).
     h1: z.string().default(''),
+    extra: z.array(z.object({ heading: z.string(), text: z.string(), video: z.object({ src: z.string(), poster: z.string(), label: z.string() }).optional() })).optional(),
     offer: z.object({ heading: z.string(), text: z.string().default(''), listIntro: z.string().default(''), list: z.array(z.string()).default([]) }).optional(),
     steps: z.object({ heading: z.string(), items: z.array(z.string()) }).optional(),
     local: z.object({ heading: z.string(), text: z.string() }).optional(),
