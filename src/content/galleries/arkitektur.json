@@ -41,7 +41,7 @@
   "steps": {
     "heading": "Slik foregår en arkitekturfotografering",
     "items": [
-      "Du fyller ut [bestillingsskjemaet](/bestilling) og forteller om bygget og hva bildene skal brukes til.",
+      "Du fyller ut [bestillingsskjemaet](/#kontakt) og forteller om bygget og hva bildene skal brukes til.",
       "Jeg tar kontakt. Lys og vær betyr mye for arkitekturbilder, og vi avtaler derfor tidspunktet nøye.",
       "Jeg fotograferer bygget.",
       "Du får de ferdige bildene."
@@ -60,7 +60,7 @@
     "items": [
       {
         "q": "Hva koster arkitekturfotografering?",
-        "a": "Det avhenger av hvor stort bygget er, hva som skal fotograferes og hvor mange bilder du trenger. Fortell om prosjektet i [bestillingsskjemaet](/bestilling), så tar jeg kontakt og gir deg en pris."
+        "a": "Det avhenger av hvor stort bygget er, hva som skal fotograferes og hvor mange bilder du trenger. Fortell om prosjektet i [bestillingsskjemaet](/#kontakt), så tar jeg kontakt og gir deg en pris."
       },
       {
         "q": "Hvorfor betyr lyset så mye?",
@@ -68,7 +68,7 @@
       },
       {
         "q": "Hvordan bestiller jeg?",
-        "a": "Fyll ut [bestillingsskjemaet](/bestilling) med adressen til stedet, og velg «Andre oppdrag» som fotopakke."
+        "a": "Fyll ut [bestillingsskjemaet](/#kontakt) med adressen til stedet, og velg «Andre oppdrag» som fotopakke."
       }
     ]
   }

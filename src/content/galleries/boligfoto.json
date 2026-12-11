@@ -44,7 +44,7 @@
   "steps": {
     "heading": "Slik foregår en boligfotografering",
     "items": [
-      "Du fyller ut [bestillingsskjemaet](/bestilling). Velg dato, boligtype og eventuelle tillegg, og skriv inn adressen.",
+      "Du fyller ut [bestillingsskjemaet](/#kontakt). Velg dato, boligtype og eventuelle tillegg, og skriv inn adressen.",
       "Jeg tar kontakt for å avtale nærmere detaljer.",
       "Jeg kommer og fotograferer boligen.",
       "Du får de ferdige bildene."
@@ -59,7 +59,7 @@
     "items": [
       {
         "q": "Hva koster en boligfotograf?",
-        "a": "Det avhenger av boligtype og hvilke tillegg du velger. Fortell hva du trenger i [bestillingsskjemaet](/bestilling), så tar jeg kontakt og gir deg en pris."
+        "a": "Det avhenger av boligtype og hvilke tillegg du velger. Fortell hva du trenger i [bestillingsskjemaet](/#kontakt), så tar jeg kontakt og gir deg en pris."
       },
       {
         "q": "Hva er kveldsfoto?",
@@ -67,11 +67,11 @@
       },
       {
         "q": "Hvordan forbereder jeg boligen til fotografering?",
-        "a": "Gjør rommene klare slik du vil at de skal se ut på bildene. Rydd for eksempel bort det som ligger framme på benker og bord, og slå på lyset i alle rom. Har du spesielle ønsker, skriver du dem i feltet «Spesielle ønsker eller kommentarer» i [bestillingsskjemaet](/bestilling)."
+        "a": "Gjør rommene klare slik du vil at de skal se ut på bildene. Rydd for eksempel bort det som ligger framme på benker og bord, og slå på lyset i alle rom. Har du spesielle ønsker, skriver du dem i feltet «Spesielle ønsker eller kommentarer» i [bestillingsskjemaet](/#kontakt)."
       },
       {
         "q": "Jeg er megler. Hvordan bestiller jeg for en selger?",
-        "a": "Fyll ut [bestillingsskjemaet](/bestilling) med adressen til boligen. Under «Info om selger/oppdrag» legger du inn oppdragsnummer og selgers navn, e-post og telefon."
+        "a": "Fyll ut [bestillingsskjemaet](/#kontakt) med adressen til boligen. Under «Info om selger/oppdrag» legger du inn oppdragsnummer og selgers navn, e-post og telefon."
       }
     ]
   },

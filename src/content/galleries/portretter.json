@@ -53,7 +53,7 @@
   "steps": {
     "heading": "Slik foregår en portrettfotografering",
     "items": [
-      "Du fyller ut [bestillingsskjemaet](/bestilling) og velger ønsket dato.",
+      "Du fyller ut [bestillingsskjemaet](/#kontakt) og velger ønsket dato.",
       "Jeg tar kontakt. Vi snakker om hva du ønsker, og avtaler tid og sted.",
       "Jeg fotograferer deg.",
       "Du får de ferdige bildene."
@@ -73,7 +73,7 @@
     "items": [
       {
         "q": "Hvor mye koster det å ta bilder hos en fotograf?",
-        "a": "Det avhenger av hvor mange som skal fotograferes, hvor mange bilder du trenger og hvor fotograferingen skal skje. Fortell hva du trenger i [bestillingsskjemaet](/bestilling), så tar jeg kontakt og gir deg en pris."
+        "a": "Det avhenger av hvor mange som skal fotograferes, hvor mange bilder du trenger og hvor fotograferingen skal skje. Fortell hva du trenger i [bestillingsskjemaet](/#kontakt), så tar jeg kontakt og gir deg en pris."
       },
       {
         "q": "Jeg er ikke vant til å bli fotografert. Går det bra?",
@@ -85,7 +85,7 @@
       },
       {
         "q": "Hvordan bestiller jeg?",
-        "a": "Velg ønsket dato i [bestillingsskjemaet](/bestilling) og «Andre oppdrag» som fotopakke. Skriv hva bildene skal brukes til, og om det gjelder én person eller flere."
+        "a": "Velg ønsket dato i [bestillingsskjemaet](/#kontakt) og «Andre oppdrag» som fotopakke. Skriv hva bildene skal brukes til, og om det gjelder én person eller flere."
       }
     ]
   }

@@ -35,7 +35,7 @@
   "steps": {
     "heading": "Slik foregår en produktfotografering",
     "items": [
-      "Du fyller ut [bestillingsskjemaet](/bestilling) og forteller hva du selger, hvor bildene skal brukes og hvor mange produkter det gjelder.",
+      "Du fyller ut [bestillingsskjemaet](/#kontakt) og forteller hva du selger, hvor bildene skal brukes og hvor mange produkter det gjelder.",
       "Jeg tar kontakt. Jeg vil gjerne forstå hva du ser for deg før vi setter i gang, så vi snakker om uttrykk, tidspunkt og pris.",
       "Jeg fotograferer produktene.",
       "Du får de ferdige bildene."
@@ -54,7 +54,7 @@
     "items": [
       {
         "q": "Hvor mye koster produktbilder hos en fotograf?",
-        "a": "Det avhenger av hvor mange produkter det gjelder, hvor mange bilder du trenger av hvert produkt og hvilket uttrykk du ønsker. Fortell hva du trenger i [bestillingsskjemaet](/bestilling), så tar jeg kontakt og gir deg en pris for ditt oppdrag."
+        "a": "Det avhenger av hvor mange produkter det gjelder, hvor mange bilder du trenger av hvert produkt og hvilket uttrykk du ønsker. Fortell hva du trenger i [bestillingsskjemaet](/#kontakt), så tar jeg kontakt og gir deg en pris for ditt oppdrag."
       },
       {
         "q": "Hva er forskjellen på packshots og stilleben?",
@@ -66,7 +66,7 @@
       },
       {
         "q": "Hvordan bestiller jeg?",
-        "a": "Fyll ut [bestillingsskjemaet](/bestilling) og velg «Andre oppdrag» som fotopakke. Det du vil fortelle om produktene, skriver du i feltet «Spesielle ønsker eller kommentarer»."
+        "a": "Fyll ut [bestillingsskjemaet](/#kontakt) og velg «Andre oppdrag» som fotopakke. Det du vil fortelle om produktene, skriver du i feltet «Spesielle ønsker eller kommentarer»."
       }
     ]
   }
