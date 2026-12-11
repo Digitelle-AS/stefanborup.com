@@ -32,9 +32,15 @@ const galleries = defineCollection({
     // Optional service-page sections. Each one is shown only when it has content.
     // Texts may hold links written as [text](/path).
     h1: z.string().default(''),
+    offer: z.object({ heading: z.string(), text: z.string().default(''), listIntro: z.string().default(''), list: z.array(z.string()).default([]) }).optional(),
     steps: z.object({ heading: z.string(), items: z.array(z.string()) }).optional(),
     local: z.object({ heading: z.string(), text: z.string() }).optional(),
     band: image.optional(),
+    // Images this page takes from another category's folder in /admin (by image key), until it has
+    // a folder of its own. coverKey and bandKey pick the top image and the full-width image among them.
+    takeImages: z.object({ from: z.string(), keys: z.array(z.string()) }).optional(),
+    coverKey: z.string().optional(),
+    bandKey: z.string().optional(),
     quote: z.object({ quote: z.string(), author: z.string(), role: z.string().default('') }).optional(),
     faq: z.object({ heading: z.string(), items: z.array(z.object({ q: z.string(), a: z.string() })) }).optional(),
   }),
