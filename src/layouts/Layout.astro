@@ -3,6 +3,8 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Toaster from '../components/Toaster.astro';
+import { getSite } from '../lib/content';
+import { siteGraph, jsonLd } from '../lib/schema';
 // Web fonts named by the original CSS (--font-body: Montserrat, --font-heading: Playfair Display).
 // Self-hosted (no Google Fonts request), latin + latin-ext only (covers æ, ø, å).
 import '@fontsource/montserrat/latin-300.css';
@@ -46,6 +48,8 @@ const canonical = new URL(path, site).href;
 // 1200 x 630, the size LinkedIn and Facebook show. JPEG because not every service reads WebP.
 const ogImage = new URL('/images/og/delingsbilde.jpg', site).href;
 const isHome = path === '/';
+const siteData = await getSite();
+const schema = jsonLd(siteGraph(site, siteData.footer, siteData.about?.image?.src));
 ---
 <!doctype html>
 <html lang="no">
@@ -74,6 +78,7 @@ const isHome = path === '/';
     <meta name="twitter:image" content={ogImage} />
     <!-- Original compiled Tailwind stylesheet from the old site, unchanged. -->
     <link rel="stylesheet" href="/assets/index-DBKj67Oc.css" />
+    {!bare && <script type="application/ld+json" set:html={schema} />}
     <slot name="head" />
   </head>
   <body>
